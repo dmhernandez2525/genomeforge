@@ -55,3 +55,6 @@ apps/desktop-windows/src-tauri/target
 *.key
 credentials.json
 service-account.json
+
+# Agent resume
+.jarvis-resume
